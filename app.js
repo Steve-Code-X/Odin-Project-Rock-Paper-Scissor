@@ -1,3 +1,9 @@
+// creating score variables for the game
+let humanScore = 0;
+let computerScore = 0;
+
+
+
 // Get the computer's choice for the game
 function getComputerChoice() {
      const randomNumber = Math.floor(Math.random() * 3);
@@ -23,3 +29,5 @@ function humanChoice(){
 }
 
 console.log(humanChoice());
+
+// 
