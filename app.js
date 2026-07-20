@@ -16,4 +16,10 @@ function getComputerChoice() {
 console.log(getComputerChoice());
 
 
+// Get the user's choice for the game
+function humanChoice(){
+     const humanChoice = prompt("Enter your choice (rock, paper, or scissors):");
+     return humanChoice.toUpperCase();
+}
 
+console.log(humanChoice());
